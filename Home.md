@@ -11,7 +11,7 @@ takanobu.inafact<span>@gmail.com</span>
 | | | 予定 |
 | --- | --- | --- |
 | 1 | 4/16 | イントロダクション |
-| 2 | 4/23 | Blender / Geometry Nodes 導入 1 |
+| 2 | 4/23 | [Blender / Geometry Nodes 導入 1](20240423_notes) |
 | 3 | 4/30 | Blender / Geometry Nodes 導入 2、小課題 |
 | 4 | 5/7  | Blender / Geometry Nodes 応用 1 |
 | 5 | 5/14 | Blender / Geometry Nodes 応用 2 |
