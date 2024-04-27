@@ -4,19 +4,19 @@
 
 takanobu.inafact<span>@gmail.com</span>
 
-## 2024年度 (火曜6限)
+## 2024年度 (前期・火曜6限)
 
 ### スケジュール
 
 | | | 予定 |
 | --- | --- | --- |
 | 1 | 4/16 | イントロダクション |
-| 2 | 4/23 | [Blender / Geometry Nodes 導入 1](20240423_notes) |
-| 3 | 4/30 | Blender / Geometry Nodes 導入 2、小課題 |
-| 4 | 5/7  | Blender / Geometry Nodes 応用 1 |
-| 5 | 5/14 | Blender / Geometry Nodes 応用 2 |
-| 6 | 5/21 | Blender / Geometry Nodes 応用 3 |
-| 7 | 5/28 | Blender / Geometry Nodes 応用 4、最終課題出題 |
+| 2 | 4/23 | [Blender 導入](20240423_notes) |
+| 3 | 4/30 | [Blender / Geometry Nodes 導入 1](20240430_notes) |
+| 4 | 5/7  | Blender / Geometry Nodes 導入 2、小課題 |
+| 5 | 5/14 | Blender / Geometry Nodes 応用 1 |
+| 6 | 5/21 | Blender / Geometry Nodes 応用 2 |
+| 7 | 5/28 | Blender / Geometry Nodes 応用 3 |
 | 8 | 6/4  | # |
 | 9 | 6/11 | # |
 | 10 | 6/18 | # |
