@@ -13,11 +13,11 @@ takanobu.inafact<span>@gmail.com</span>
 | 1 | 4/16 | イントロダクション |
 | 2 | 4/23 | [Blender 導入](20240423_notes) |
 | 3 | 4/30 | [Blender / Geometry Nodes 導入 1](20240430_notes) |
-| 4 | 5/7  | [Blender / Geometry Nodes 導入 2、小課題](20240507_notes) |
+| 4 | 5/7  | [Blender / Geometry Nodes 導入 2](20240507_notes) |
 | 5 | 5/14 | Blender / Geometry Nodes 応用 1 |
 | 6 | 5/21 | Blender / Geometry Nodes 応用 2 |
 | 7 | 5/28 | Blender / Geometry Nodes 応用 3 |
-| 8 | 6/4  | # |
+| 8 | 6/4  | 最終課題出題 |
 | 9 | 6/11 | # |
 | 10 | 6/18 | # |
 | 11 | 6/25 | # |
