@@ -16,7 +16,7 @@ takanobu.inafact<span>@gmail.com</span>
 | 4 | 5/7  | [Blender / Geometry Nodes 導入 2](20240507_notes) |
 | 5 | 5/14 | [Blender / Geometry Nodes 応用 1](20240514_notes)|
 | 6 | 5/21 | [Blender / Geometry Nodes 応用 2](20240521_notes) |
-| 7 | 5/28 | Blender / Geometry Nodes 応用 3 |
+| 7 | 5/28 | [Blender / Geometry Nodes 応用 3](20240528_notes) |
 | 8 | 6/4  | 最終課題出題 |
 | 9 | 6/11 | # |
 | 10 | 6/18 | # |
