@@ -16,9 +16,9 @@ takanobu.inafact<span>@gmail.com</span>
 | 4 | 5/7  | [Blender / Geometry Nodes 導入 2](20240507_notes) |
 | 5 | 5/14 | [Blender / Geometry Nodes 応用 1](20240514_notes)|
 | 6 | 5/21 | [Blender / Geometry Nodes 応用 2](20240521_notes) |
-| 7 | 5/28 | [Blender / Geometry Nodes 応用 3](20240528_notes) |
-| 8 | 6/4  | 最終課題出題 |
-| 9 | 6/11 | # |
+| 7 | 5/28 | [Blender / Geometry Nodes 応用 3 - PLATEAUのデータの利用 - 中間課題出題](20240528_notes) |
+| 8 | 6/4  | PLATEAUのデータの利用 - Unity 導入 1 |
+| 9 | 6/11 | PLATEAUのデータの利用 - Unity 導入 2 - 中間課題講評 - 最終課題出題 |
 | 10 | 6/18 | # |
 | 11 | 6/25 | # |
 | 12 | 7/2  | # |
