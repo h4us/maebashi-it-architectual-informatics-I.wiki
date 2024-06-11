@@ -29,6 +29,6 @@ takanobu.inafact<span>@gmail.com</span>
 ### Index
 
 * [中間課題](20240528_notes#中間課題)
-* [最終課題](final_assignment.md)
+* [最終課題](final_assignment)
 * Appendix
   * [参考書籍・ウェブサイトなど](参考書籍・ウェブサイトなど)
