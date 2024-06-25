@@ -9,22 +9,22 @@ takanobu.inafact<span>@gmail.com</span>
 ### スケジュール
 
 | | | 予定 |
-| --- | --- | --- |
-| 1 | 4/16 | イントロダクション |
-| 2 | 4/23 | [Blender 導入](20240423_notes) |
-| 3 | 4/30 | [Blender / Geometry Nodes 導入 1](20240430_notes) |
-| 4 | 5/7  | [Blender / Geometry Nodes 導入 2](20240507_notes) |
-| 5 | 5/14 | [Blender / Geometry Nodes 応用 1](20240514_notes)|
-| 6 | 5/21 | [Blender / Geometry Nodes 応用 2](20240521_notes) |
-| 7 | 5/28 | [Blender / Geometry Nodes 応用 3 - PLATEAUのデータの利用 - 中間課題出題](20240528_notes) |
-| 8 | 6/4  | [PLATEAUのデータの利用 - Unity 導入 1](20240604_notes) |
-| 9 | 6/11 | [PLATEAUのデータの利用 - Unity 導入 2 - 中間課題講評](20240611_notes) |
-| 10 | 6/18 | [動きから形態をつくる - 物理シミュレーションの応用 : Blender 1](20240618_notes) |
-| 11 | 6/25 | [動きから形態をつくる - 物理シミュレーションの応用 : Blender 2](20240625_notes) |
-| 12 | 7/2  | 応用可能な情報をモデリングデータに埋め込む : Blender BIMの利用と概観 |
-| 13 | 7/9  | AI・機械学習を応用したモデリング : Blender / Unity |
-| 14 | 7/16 | AI・機械学習を応用したモデリング : Blender / Unity 2 |
-| 15 | 7/23 | 最終課題講評 |
+| --- | ---- | ---- |
+| 1   | 4/16 | イントロダクション |
+| 2   | 4/23 | [Blender 導入](20240423_notes) |
+| 3   | 4/30 | [Blender / Geometry Nodes 導入 1](20240430_notes) |
+| 4   | 5/7  | [Blender / Geometry Nodes 導入 2](20240507_notes) |
+| 5   | 5/14 | [Blender / Geometry Nodes 応用 1](20240514_notes)|
+| 6   | 5/21 | [Blender / Geometry Nodes 応用 2](20240521_notes) |
+| 7   | 5/28 | [Blender / Geometry Nodes 応用 3 - PLATEAUのデータの利用 - 中間課題出題](20240528_notes) |
+| 8   | 6/4  | [PLATEAUのデータの利用 - Unity 導入 1](20240604_notes) |
+| 9   | 6/11 | [PLATEAUのデータの利用 - Unity 導入 2 - 中間課題講評](20240611_notes) |
+| 10  | 6/18 | [動きから形態をつくる - 物理シミュレーションの応用 : Blender 1](20240618_notes) |
+| 11  | 6/25 | [動きから形態をつくる - 物理シミュレーションの応用 : Blender 2](20240625_notes) |
+| 12  | 7/2  | AI・機械学習を応用したモデリング : Blender / Unity |
+| 13  | 7/9  | AI・機械学習を応用したモデリング : Blender / Unity 2 |
+| 14  | 7/16 | 応用可能な情報をモデリングデータに埋め込む : Blender BIMの利用と概観 |
+| 15  | 7/23 | 最終課題講評 |
 
 ### Index
 
