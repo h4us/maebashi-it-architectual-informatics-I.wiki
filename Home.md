@@ -20,7 +20,7 @@ takanobu.inafact<span>@gmail.com</span>
 | 8 | 6/4  | [PLATEAUのデータの利用 - Unity 導入 1](20240604_notes) |
 | 9 | 6/11 | [PLATEAUのデータの利用 - Unity 導入 2 - 中間課題講評](20240611_notes) |
 | 10 | 6/18 | [動きから形態をつくる - 物理シミュレーションの応用 : Blender 1](20240618_notes) |
-| 11 | 6/25 | 動きから形態をつくる - 物理シミュレーションの応用 : Blender / Unity 2 |
+| 11 | 6/25 | [動きから形態をつくる - 物理シミュレーションの応用 : Blender 2](20240625_notes) |
 | 12 | 7/2  | 応用可能な情報をモデリングデータに埋め込む : Blender BIMの利用と概観 |
 | 13 | 7/9  | AI・機械学習を応用したモデリング : Blender / Unity |
 | 14 | 7/16 | AI・機械学習を応用したモデリング : Blender / Unity 2 |
@@ -29,6 +29,6 @@ takanobu.inafact<span>@gmail.com</span>
 ### Index
 
 * [中間課題](20240528_notes#中間課題)
-* [最終課題](final_assignment)
+* [最終課題](最終課題)
 * Appendix
   * [参考書籍・ウェブサイトなど](参考書籍・ウェブサイトなど)
