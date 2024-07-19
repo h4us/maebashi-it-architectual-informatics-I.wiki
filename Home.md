@@ -23,7 +23,7 @@ takanobu.inafact<span>@gmail.com</span>
 | 11  | 6/25 | [動きから形態をつくる - 物理シミュレーションの応用 : Blender 2](20240625_notes) |
 | 12  | 7/2  | [AI・機械学習を応用したモデリング : Blender](20240702_notes) |
 | 13  | 7/9  | [AI・機械学習を応用したモデリング : Blender 2 / 応用可能な情報をモデリングデータに埋め込む : Blender BIMの概観](20240709_notes) |
-| 14  | 7/16 | AI・機械学習を応用したモデリング : Blender 3 / 応用可能な情報をモデリングデータに埋め込む : Blender BIMの概観 2|
+| 14  | 7/16 | [これまでの振り返り \| Python APIを使用したBlenderの操作 \| (AI・機械学習を応用したモデリング : Blender 3)](20240716_notes)|
 | 15  | 7/23 | 最終課題講評 |
 
 ### Index
