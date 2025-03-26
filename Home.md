@@ -4,7 +4,16 @@
 
 takanobu.inafact<span>@gmail.com</span>
 
+## 2025年度 (前期・火曜6限)
+
+TBA
+
+
+<details>
+<summary>
+
 ## 2024年度 (前期・火曜6限)
+</summary>
 
 ### スケジュール
 
@@ -32,3 +41,4 @@ takanobu.inafact<span>@gmail.com</span>
 * [最終課題](最終課題)
 * Appendix
   * [参考書籍・ウェブサイトなど](参考書籍・ウェブサイトなど)
+</details>
