@@ -29,6 +29,7 @@ takanobu.inafact<span>@gmail.com</span>
 ### Index
 
 * [小課題 1](20250603_notes#小課題)
+* [　細かいTipsやトラブルシューティング](2025_appendix)
 
 
 <details>
