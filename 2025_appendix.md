@@ -53,4 +53,4 @@ Append や Link などを使用する以外の方法として、特定の Geomet
 
 - アセットライブラリに登録してあるものは、オブジェクトであれば __*3D Viewport*__ へのドラッグ＆ドロップで利用可能です。
 
-[サンプルのアセットファイル]()
+[サンプルのアセットファイル](https://github.com/h4us/maebashi-it-architectual-informatics-I/releases/download/20250722-extra/Assetpack.blend)
