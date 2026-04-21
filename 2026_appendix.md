@@ -39,7 +39,7 @@ __*Tooltips*__ と __*Reports*__ にのみチェックを入れます。
 
 ### 入力装置系
 
-ノートPCの持参が前提なので、キーボードのNumpadキーの置き換えおよび、一部のマウスボタン操作をタッチパッド + キーボード操作に置き換える設定をします。
+ノートPCの持参が前提なので、キーボードのNumpadキーの置き換えおよび、一部のマウスボタン操作をタッチパッド + キーボード操作に置き換える設定をします（マウスを持参している人は __*Emulate 3 Button Mouse*__ に関しては任意でOK）。
 
 ![fig4](assets/2026_appendix/fig2.png)
 
@@ -57,6 +57,30 @@ __*Preferences*__ ウィンドウ左下のボタンをクリックすると出�
 
 ![fig1-gif](assets/2026_appendix/fig1.gif)
 
+
+## Blenderがウェブサイトからダウンロードできない・ダウンロードしたファイルを開けない・インストールできない、など
+
+### ダウンロードできない・ダウンロードしたファイルを開けない
+
+Windows及びウェブブラウザのセキュリティ設定を確認してください。
+
+（＊参考： https://www.printform.jp/support/dl_info_edge.htm ）
+
+### コンピューターの仕様の確認
+
+Microsoft Surface Laptopなど、CPUのアーキテクチャが異なる場合は、合致したBlenderをダウンロード / インストールする必要があります。
+
+「設定」アプリ → __*システム*__ → __*バージョン情報*__ を開き__*デバイスの仕様*__ のプロセッサの項目を確認します。プロセッサがIntel製のもの以外の場合は、ダウンロードページの「macOS, Linux, and other versions」とあるセレクトボックスからARMプロセッサ版を選択してダウンロードしてください。
+
+![fig5](assets/2026_appendix/fig5.jpg)
+
+### BlenderをWindowsに直接インストールせずに使う
+
+前述のセキュリティ設定の関係等でインストーラーを実行できない場合や、異なるバージョンのBlenderを並行して使用したい場合などには、ポータブル版のBlenderを利用できます。ダウンロードページの「macOS, Linux, and other versions」とあるセレクトボックスから使用しているCPUアーキテクチャの「Portable (.zip)」を選択してダウンロードし、zipファイルを解凍します。
+
+![fig6](assets/2026_appendix/fig6.jpg)
+
+解凍したフォルダの中にある「blender.exe」もしくは「blender-launcher.exe」を開きます。
 
 ## Blenderのリセット
 
