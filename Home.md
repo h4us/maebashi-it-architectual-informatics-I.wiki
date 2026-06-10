@@ -29,6 +29,8 @@ takanobu.inafact<span>@gmail.com</span>
 
 ### Index
 
+- [小課題 2](20260602_notes#実習小課題)
+- [小課題 1](20260526_notes#実習小課題)
 - [Blenderの細かいTipsやトラブルシューティング](2026_appendix)
 
 <details>
